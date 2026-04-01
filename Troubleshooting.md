@@ -51,4 +51,4 @@ This page lists common technical issues encountered when setting up Tally Server
 
 ---
 
-*Still having issues? Open a [GitHub Issue](https://github.com/paulo-fernando/ATEMTallyServer/issues) and provide your `config.json` and a screenshot of the Error Log.*
+*Still having issues? Open a [GitHub Issue](https://github.com/paulofernando1/ATEMTallyServer/issues) and provide your `config.json` and a screenshot of the Error Log.*
