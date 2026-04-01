@@ -1,1 +1,1 @@
-&copy; 2026 Paulo Fernando
+&copy; 2026 Paulo Fernando - Gandget S&P
