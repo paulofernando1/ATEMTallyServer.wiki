@@ -39,4 +39,4 @@ To enable Repeater Mode on a Tally unit:
 
 ---
 
-**Next:** [Repeater Mode](Repeater-Mode-(Mesh-Connections))
+**Next:** [Web Tally](Web-Tally-Guide)
