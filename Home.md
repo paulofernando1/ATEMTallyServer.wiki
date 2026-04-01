@@ -5,7 +5,7 @@ Tally Server Pro is a professional-grade, multi-protocol tally server designed f
 ## 🗂️ Table of Contents
 
 1.  **[Introduction](#)**
-    *   [Introduction](Home.md)
+    *   [Introduction](Home)
     *   [Features](Home.md#-features)
 2.  **[User Guide](#)**
     *   [Getting Started](Getting-Started.md)
