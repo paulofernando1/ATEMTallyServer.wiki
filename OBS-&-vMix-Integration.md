@@ -42,4 +42,4 @@ One of the unique features of Tally Server Pro is its ability to merge signals f
 
 ---
 
-*For more technical details on the underlying binary translation, visit the [Protocol Specifications](Protocol-Specifications.md).*
+*For more technical details on the underlying binary translation, visit the [Protocol Specifications](Protocols).*
