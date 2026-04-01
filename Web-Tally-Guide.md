@@ -42,4 +42,4 @@ We understand that professional broadcast environments are often air-gapped (no 
 
 ---
 
-**Next:** [Binary Protocol Specifications](Protocol-Specifications.md)
+**Next:** [Troubleshooting](Troubleshooting)
