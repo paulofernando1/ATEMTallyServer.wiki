@@ -41,4 +41,4 @@ If you don't have enough hardware tally lights, you can use any smartphone or ta
 
 ---
 
-**Next:** [Hardware & Firmware Setup](Hardware & Firmware)
+**Next:** [Hardware & Firmware Setup](Hardware-&-Firmware-Setup)
