@@ -56,4 +56,4 @@ Once flashed, the OLED display will show:
 
 ---
 
-**Next:** [Repeater Mode Architecture](Repeater-Mode.md)
+**Next:** [OBS & vMix Integration](OBS-&-vMix-Integration)
